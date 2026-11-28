@@ -2,7 +2,7 @@
 
 ## 1. Window
 - "Heute", "morgen", "diese Woche": call `list_events` with `from`/`to` as dates in the user's time zone. A date-only `to` covers that whole day; check the echoed `window`.
-- Without a named account, all accounts are read. Holidays and other subscriptions only appear with `includeSubscribed: true`; use it for week overviews and planning, not for a quick "what's next".
+- Without a named account, all accounts are read. Holidays and other subscriptions only appear with `includeSubscribed: true` (or when named in `calendarIds`); use it for week overviews and planning, not for a quick "what's next".
 
 ## 2. What matters first
 1. Invitations still awaiting an answer (`needsReply`); for a full list call `list_events` with `needsReply: true` over the next weeks.

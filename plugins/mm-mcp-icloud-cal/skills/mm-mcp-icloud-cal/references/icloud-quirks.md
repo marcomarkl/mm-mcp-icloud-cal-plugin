@@ -5,7 +5,7 @@ Use these to explain results and errors; the server already handles the technica
 | Situation | What to tell the user / do |
 |---|---|
 | Event with attendees changed, moved or deleted | iCloud emails everyone at once and cannot be told not to; always via preview and confirmation |
-| Subscribed calendars (holidays, sports, school) | iCloud does not deliver their events over this interface; the server reads the feed itself with `includeSubscribed: true`; read-only |
+| Subscribed calendars (holidays, sports, school) | iCloud does not deliver their events over this interface; the server reads the feed itself with `includeSubscribed: true` or `calendarIds`, and in `get_free_busy` when the subscription counts for availability; read-only |
 | Reminders, Birthdays calendar, Siri suggestions | Not reachable; Reminders and birthdays live elsewhere at Apple. Do not report as a problem |
 | Free/busy of other people | Not available; only the user's own times |
 | Sharing or publishing a calendar | Not offered (sends invitations, changes account state); the user does that in the Calendar app |
