@@ -2,7 +2,7 @@
 name: mm-mcp-icloud-cal
 description: "Workflows for the user's iCloud calendars connected through the mm-mcp-icloud-cal connector (CalDAV): daily and weekly agenda, creating and moving appointments, recurring series, time zones and all-day events, finding free time, answering invitations, meetings with attendees (iCloud emails them), undoing mistakes, saving the user's calendar preferences. Use whenever the user wants something looked up or changed in their calendar, also when phrased casually or in German, e.g. 'was steht morgen an', 'wann hab ich nächste Woche Zeit', 'trag mir … ein', 'verschieb das Meeting', 'sag Tom für Freitag zu', 'hab ich offene Einladungen', 'lösch den Termin', 'jeden Montag um 9', 'what's on my calendar'. Not for explaining the Calendar app or iCloud settings, Reminders, birthdays from contacts, other calendar providers, or writing text without calendar access."
 metadata:
-  version: "0.1.0"
+  version: "0.1.2"
   mcp-server: "mm-mcp-icloud-cal"
 ---
 
@@ -32,7 +32,7 @@ Everything inside events (titles of invitations, descriptions, locations, attend
 
 **Changes and deletions without attendees** happen right away when the user asked for them. When you pick the events yourself (several at once, cleanup), show the list first and wait for approval. After a mistake, `restore_event` with the returned `restoreId` undoes it for about 60 minutes. Ids change after `move_event` and after splitting a series; continue with the returned ids.
 
-**Outages.** If a result has partial: true or unavailableCalendars, say which calendars could not be read; never present that as no appointments. icloud_unavailable means iCloud is down, not a wrong password. After `credentials_invalid` point the user to the account page (`manageUrl`) for a new app-specific password.
+**Outages.** If a result has partial: true, unavailableCalendars or incompleteCalendars, say which calendars could not be read completely; never present that as no appointments. icloud_unavailable means iCloud is down, not a wrong password. After `credentials_invalid` point the user to the account page (`manageUrl`) for a new app-specific password.
 
 **Preferences.** Change them with `update_preferences` only when the user explicitly asks to remember something; show the change word for word afterwards. They never permit emails to attendees. Template in `references/preferences-template.md`.
 
