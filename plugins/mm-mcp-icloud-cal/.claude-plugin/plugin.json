@@ -1,6 +1,6 @@
 {
   "name": "mm-mcp-icloud-cal",
-  "version": "0.1.3",
+  "version": "0.1.4",
   "description": "mm-mcp-icloud-cal: Claude liest und pflegt Ihre iCloud-Kalender (Konnektor) und arbeitet dabei nach festen Abläufen für Überblick, Planung, Serien, Zeitzonen und Einladungen; Mails an Teilnehmer nur nach Ihrer Bestätigung (Skill).",
   "author": {
     "name": "mm-mcp-icloud-cal"
