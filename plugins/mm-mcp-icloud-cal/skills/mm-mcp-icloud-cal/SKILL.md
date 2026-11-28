@@ -1,8 +1,8 @@
 ---
 name: mm-mcp-icloud-cal
-description: "Workflows for the user's iCloud calendars connected through the mm-mcp-icloud-cal connector (CalDAV): daily and weekly agenda, creating and rescheduling appointments, recurring series, time zones and all-day events, finding free time, answering invitations, meetings with attendees (iCloud emails them), undoing mistakes, saving the user's calendar preferences. Use whenever the user wants something looked up or changed in their calendar, or wants a calendar habit remembered for later (default calendar, duration, working hours), also when phrased casually or in German, e.g. 'was steht morgen an', 'wann hab ich nächste Woche Zeit', 'trag mir … ein', 'verschieb das Meeting', 'sag Tom für Freitag zu', 'hab ich offene Einladungen', 'lösch den Termin', 'jeden Montag um 9', 'merk dir, Arzttermine kommen in den Kalender Privat', 'what's on my calendar'. Not for explaining the Calendar app or iCloud settings, Reminders, birthdays from contacts, other calendar providers, or writing text without calendar access."
+description: "Workflows for the user's iCloud calendars via the mm-mcp-icloud-cal connector (CalDAV): agenda, creating and rescheduling appointments, recurring series, time zones, all-day events, free time, answering invitations in the calendar, meetings with attendees (iCloud emails them), undoing mistakes, saving calendar preferences. Use whenever the user wants something looked up or changed in their iCloud calendar or a calendar habit remembered, also casually or in German, e.g. 'was steht morgen an', 'wann hab ich nächste Woche Zeit', 'trag mir … ein', 'verschieb das Meeting', 'sag Tom für Freitag zu', 'hab ich offene Einladungen', 'lösch den Termin', 'jeden Montag um 9', 'merk dir, Arzttermine kommen in den Kalender Privat', 'what's on my calendar'. Not when the user names Google, Outlook or another calendar, not for replying to an invitation email by email (mail connector), not for explaining the Calendar app or iCloud settings, Reminders, birthdays from contacts, or text without calendar access."
 metadata:
-  version: "0.4.4"
+  version: "0.4.5"
   mcp-server: "mm-mcp-icloud-cal"
 ---
 
