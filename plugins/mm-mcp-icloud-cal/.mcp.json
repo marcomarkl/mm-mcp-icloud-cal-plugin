@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "mm-mcp-icloud-cal": {
+      "type": "http",
+      "url": "https://mcp-cal.marco-markl.at/mcp"
+    }
+  }
+}
